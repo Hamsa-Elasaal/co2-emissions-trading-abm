@@ -22,7 +22,7 @@ A tick is one month. Emissions decay by 15%, then grow by a random amount drawn 
 
 ## Main finding
 
-The cap-multiplier is what moves the market. With ten firms and the base emission rate at its maximum of 25, a cap-multiplier above 16 stopped the model quickly: most firms stayed inside their caps, almost no trading happened, and the system settled at once. At 16 or below, more firms ran over their cap, trading took off and the run went on much longer, so 16 behaves as a turning point. Holding the cap-multiplier at 16 with ten firms, base emission rates from 5 to 20 stopped the model very quickly, usually after the first tick, while higher rates kept it running, with no single turning point. The report reads all of this qualitatively, as shifts in trading and run length; it reports no prices or abatement totals.
+The cap-multiplier is what moves the market. With ten firms and the base emission rate at its maximum of 25, a cap-multiplier above 16 stopped the model quickly: most firms stayed inside their caps, almost no trading happened, and the system settled at once. At 16 or below, more firms ran over their cap, trading took off and the run went on much longer, so 16 behaves as a turning point. Holding the cap-multiplier at 16 with ten firms, base emission rates from 5 to 20 stopped the model very quickly, usually after the first tick, while higher rates kept it running, with no single turning point. The report reads all of this qualitatively, as shifts in trading and run length; it reports no prices or abatement totals. The full written report is in this repository as `co2-trading-report.pdf` (25 pages), and the project presentation as `co2-slides.pdf` (26 slides).
 
 ## Future extensions
 
@@ -49,6 +49,7 @@ Open `CO2-Trading-Model.nlogo` in NetLogo, press Setup, then Go. Ten factories w
 - `co2-banner.jpg`: the banner above.
 - `project-brief.pdf`: a one-page summary of the project.
 - `co2-trading-report.pdf`: the full project report, 25 pages.
+- `co2-slides.pdf`: the project presentation, 26 slides.
 
 ## Notes
 
