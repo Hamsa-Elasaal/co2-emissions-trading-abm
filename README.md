@@ -33,7 +33,7 @@ No model file is included in this repository. Running it means opening the NetLo
 
 ## Notes
 
-- The model's output files are not included, so the figures quoted in the course report cannot be reproduced from this repository alone.
+- The model's output files are not included, so the results cannot be reproduced from this repository alone.
 - Every statement above comes from the one-page brief in this repository. Where the brief records no value, this README says so instead of filling it in.
 
 ---
