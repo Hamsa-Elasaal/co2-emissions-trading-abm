@@ -36,7 +36,7 @@ The report lists five extensions it plans rather than features the model already
 
 ## Tools used
 
-`NetLogo` 6.4.0, which runs the model. The one-page brief also lists Python; neither the model file nor the report contains Python code.
+`NetLogo` 6.4.0, which runs the model. The project's one-page brief, which is not included here, also listed Python; neither the model file nor the report contains Python code.
 
 ## How to run / reproduce
 
@@ -47,7 +47,6 @@ Open `CO2-Trading-Model.nlogo` in NetLogo, press Setup, then Go. Ten factories w
 - `README.md`: this file.
 - `CO2-Trading-Model.nlogo`: the full NetLogo model, 882 lines, with its Interface and Info tabs.
 - `co2-banner.jpg`: the banner above.
-- `project-brief.pdf`: a one-page summary of the project.
 - `co2-trading-report.pdf`: the full project report, 25 pages.
 - `co2-slides.pdf`: the project presentation, 26 slides.
 
