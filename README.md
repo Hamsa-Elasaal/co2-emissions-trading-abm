@@ -24,6 +24,16 @@ A tick is one month. Emissions decay by 15%, then grow by a random amount drawn 
 
 The cap-multiplier is what moves the market. With ten firms and the base emission rate at its maximum of 25, a cap-multiplier above 16 stopped the model quickly: most firms stayed inside their caps, almost no trading happened, and the system settled at once. At 16 or below, more firms ran over their cap, trading took off and the run went on much longer, so 16 behaves as a turning point. Holding the cap-multiplier at 16 with ten firms, base emission rates from 5 to 20 stopped the model very quickly, usually after the first tick, while higher rates kept it running, with no single turning point. The report reads all of this qualitatively, as shifts in trading and run length; it reports no prices or abatement totals.
 
+## Future extensions
+
+The report lists five extensions it plans rather than features the model already has:
+
+- Green technologies: firms invest in cleaner technology and cut their emissions over time.
+- Dynamic government intervention: the cap or the credit price is changed directly, with penalties for firms that break the rules and incentives for those that comply.
+- Market power differences: larger firms with more financial weight are added, to see whether they dominate the market.
+- Tree absorption agents: environmental agents such as trees absorb emissions from nearby factories.
+- Behavioral firms: some firms behave irrationally or conservatively, avoiding trades or reacting slowly to prices.
+
 ## Tools used
 
 `NetLogo` 6.4.0, which runs the model. The one-page brief also lists Python; neither the model file nor the report contains Python code.
