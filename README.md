@@ -1,41 +1,40 @@
-# CO2 Emissions Trading Market — Agent-Based Model
+# CO2 Emissions Trading Market: An Agent-Based Model
 
-How does a cap-and-trade emissions market behave under different caps and trading rules?
+How does a cap-and-trade market behave under different caps and trading rules?
 
 ## The question
 
-How does a cap-and-trade emissions market behave under different caps and trading rules?
+How does a cap-and-trade market for CO2 emission permits behave under different caps and trading rules?
 
 ## The data
 
-No external dataset — the model simulates firms with heterogeneous abatement costs. Inputs are defined in the NetLogo model, which is **not included**.
+Simulated rather than observed: firms trading emission permits inside an agent-based model. The cap is set at 16 times a baseline multiplier. No data file is included, because the model generates its own.
 
 ## The method
 
-Agent-based model in NetLogo: firms choose between abating and buying permits, while the cap and market rules are varied across runs.
+A NetLogo agent-based model in which firms carry heterogeneous abatement costs and trade permits with each other. Scenarios vary the cap and the trading rules, and the model reports the resulting permit price and the abatement achieved.
 
 ## Main finding
 
-At a cap multiplier of 16 the market flips from quick compliance to constant trading.
+The model shows how the market price and the level of abatement respond to the cap and to the trading rules, including under the 16x cap. The numbers behind that, the prices, the abatement levels and the scenario comparisons, are NetLogo output and are not recorded in this repository: the brief here is a one-page summary.
 
 ## Tools used
 
-`NetLogo`
+`NetLogo`, `Python`.
 
 ## How to run / reproduce
 
-No runnable code is included. To reproduce, open the NetLogo model in NetLogo 6.x and run the experiment with the cap multiplier swept from 1 to 20. `project-brief.pdf` documents the design and result.
+No model file is included in this repository. Running it means opening the NetLogo model, setting the cap multiplier and the trading rules for the scenario you want, and reading the permit price and abatement from the output.
 
 ## Contents
 
-- project-brief.pdf — a short visual summary of the project.
-- README.md — this file.
+- `README.md`: this file.
+- `project-brief.pdf`: a one-page summary of the project.
 
 ## Notes
 
-- No raw datasets, exam papers, lecture material, or third-party work are included in this repository.
-- Where a dataset is public, the source is named above so you can download it yourself.
-- Anything not verifiable from the project material is marked **TODO**.
+- The model's output files are not included, so the figures quoted in the course report cannot be reproduced from this repository alone.
+- Every statement above comes from the one-page brief in this repository. Where the brief records no value, this README says so instead of filling it in.
 
 ---
 
