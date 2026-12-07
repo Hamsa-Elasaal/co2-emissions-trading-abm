@@ -1,4 +1,4 @@
-![CO2 emissions trading market](co2-banner.png)
+![CO2 emissions trading market](co2-banner.jpg)
 
 # CO2 Emissions Trading Market: An Agent-Based Model
 
@@ -46,7 +46,7 @@ Open `CO2-Trading-Model.nlogo` in NetLogo, press Setup, then Go. Ten factories w
 
 - `README.md`: this file.
 - `CO2-Trading-Model.nlogo`: the full NetLogo model, 882 lines, with its Interface and Info tabs.
-- `co2-banner.png`: the banner above.
+- `co2-banner.jpg`: the banner above.
 - `project-brief.pdf`: a one-page summary of the project.
 - `co2-trading-report.pdf`: the full project report, 25 pages.
 
